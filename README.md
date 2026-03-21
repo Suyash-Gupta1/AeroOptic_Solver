@@ -12,3 +12,4 @@
 The core solver was modified to dynamically allocate memory and calculate two critical aerospace fields at runtime:
 1. **Local Mach Number (`Ma`)**: Calculated dynamically using localized speed of sound.
 2. **Numerical Schlieren (`schlieren`)**: An optical diagnostic field representing the magnitude of the density gradient (`mag(fvc::grad(rho))`) to accurately capture shock wave formations without artificial post-processing.
+<img width="852" height="609" alt="Screenshot 2026-03-20 235010" src="https://github.com/user-attachments/assets/dfd8a343-7e37-4587-960f-d7046bafb4f1" />
